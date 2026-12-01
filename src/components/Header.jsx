@@ -163,10 +163,10 @@ return (
         </ul>
 
         <a
-          href="#testing"
+          href="https://www.yonahbaits.com/"
           className="btn-anim mt-5 w-full"
         >
-          <span>Test Razor</span>
+          <span>Shop Now</span>
           <ArrowUpRight size={15} className="ml-auto" />
         </a>
       </nav>

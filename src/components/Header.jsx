@@ -84,10 +84,10 @@ return (
 
         {/* Desktop CTA */}
         <a
-          href="#testing"
+          href="https://www.yonahbaits.com/yonah-slam-kit"
           className="btn-anim group hidden sm:inline-flex"
         >
-          <span>Test Razor</span>
+          <span>Try Now</span>
 
           <ArrowUpRight
             size={15}
